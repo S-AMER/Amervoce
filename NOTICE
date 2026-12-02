@@ -1,0 +1,3 @@
+Amervoce usa OmniVoice (https://github.com/k2-fsa/OmniVoice), Apache License 2.0, copyright degli autori k2-fsa.
+Questo progetto non include il codice o i pesi di OmniVoice: vengono scaricati da PyPI e Hugging Face.
+Codice originale di Amervoce: nessuna licenza ancora scelta dal proprietario.
